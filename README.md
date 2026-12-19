@@ -25,7 +25,14 @@ software that solve real-world problems.
 **Tools:** Git, GitHub, VS Code, DaVinci Resolve
 
 ---
+---
 
+### GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nithilakshana-dev&show_icons=true&hide_border=true&theme=transparent" height="150" />
+  <img src="https://streak-stats.demolab.com?user=nithilakshana-dev&hide_border=true&theme=transparent" height="150" />
+</p>
 ### Featured Projects
 
 | Project | Description | |

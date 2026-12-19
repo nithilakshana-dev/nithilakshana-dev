@@ -25,7 +25,6 @@ software that solve real-world problems.
 **Tools:** Git, GitHub, VS Code, DaVinci Resolve
 
 ---
----
 
 ### GitHub Activity
 

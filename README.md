@@ -14,14 +14,6 @@ software that solve real-world problems.
 
 ---
 
-### A little about my work
-
-- **QueryPilot** — AI-powered data analysis assistant
-- **EduSphere** — AI-powered education platform
-- **Between Us** — A personal two-user interactive web application
-
----
-
 ### Tech I work with
 
 **Languages:** Python, JavaScript, R, SQL
@@ -31,3 +23,13 @@ software that solve real-world problems.
 **AI & Data:** Machine Learning, Agentic AI, ChromaDB
 
 **Tools:** Git, GitHub, VS Code, DaVinci Resolve
+
+---
+
+### Featured Projects
+
+| Project | Description | |
+|---|---|---|
+| **QueryPilot** | AI-powered data analysis assistant | [View ↗](https://github.com/nithilakshana-dev/Query-Pilot) |
+| **Sync Lounge** | Real-time communication and shared media platform | [View ↗](https://github.com/nithilakshana-dev/sync-lounge) |
+| **EduSphere** | Department-centric smart campus portal | [View ↗](https://github.com/Pradiksha-Siva/EduSphere) |

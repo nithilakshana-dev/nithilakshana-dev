@@ -33,6 +33,18 @@ software that solve real-world problems.
   <img src="https://github-readme-stats.vercel.app/api?username=nithilakshana-dev&show_icons=true&hide_border=true&theme=transparent" height="150" />
   <img src="https://streak-stats.demolab.com?user=nithilakshana-dev&hide_border=true&theme=transparent" height="150" />
 </p>
+---
+
+### Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/nithilakshana-matheswaran">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
+  </a>
+  <a href="https://github.com/nithilakshana-dev">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github" />
+  </a>
+</p>
 ### Featured Projects
 
 | Project | Description | |

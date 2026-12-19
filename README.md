@@ -160,6 +160,18 @@ A collaborative, department-centric smart campus portal developed with Pradiksha
 
 ## ☾ GitHub Activity
 
+### ☾ GitHub Activity
+
+<div align="center">
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nithilakshana-dev&bg_color=090B1A&color=E8DDF5&line=B9A0E8&point=D994B9&area=true&area_color=7656A8&hide_border=true&custom_title=Contribution%20Journey)
+
+<br/>
+
+![GitHub Streak](https://streak-stats.demolab.com?user=nithilakshana-dev&hide_border=true&background=090B1A&ring=B9A0E8&fire=D994B9&currStreakLabel=B9A0E8&sideLabels=E8DDF5&currStreakNum=E8DDF5&sideNums=B9A0E8&dates=9B91B5)
+
+</div>
+
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nithilakshana-dev&bg_color=090B1A&color=E8DDF5&line=B9A0E8&point=D994B9&area=true&area_color=7656A8&hide_border=true&custom_title=Contribution%20Journey" />
